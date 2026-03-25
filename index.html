@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>INFYNIX | Architectural Systems &amp; Engineering Luxury</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&amp;family=Manrope:wght@300;400;500;600;700&amp;family=Inter:wght@400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#dfe2ee",
+              "on-primary-container": "#00285b",
+              "surface-container-low": "#181c24",
+              "surface-container-highest": "#31353e",
+              "inverse-primary": "#005bbf",
+              "background": "#0f131c",
+              "surface-variant": "#31353e",
+              "outline-variant": "#424753",
+              "error-container": "#93000a",
+              "secondary-fixed-dim": "#b2c7f5",
+              "tertiary-fixed-dim": "#ffb873",
+              "surface-container": "#1c2028",
+              "tertiary-fixed": "#ffdcbf",
+              "primary-fixed-dim": "#acc7ff",
+              "on-error": "#690005",
+              "tertiary-container": "#d37b02",
+              "on-secondary-fixed-variant": "#32476d",
+              "error": "#ffb4ab",
+              "on-surface-variant": "#c2c6d5",
+              "on-tertiary": "#4b2800",
+              "on-tertiary-fixed-variant": "#6a3b00",
+              "on-surface": "#dfe2ee",
+              "primary-fixed": "#d7e2ff",
+              "on-background": "#dfe2ee",
+              "secondary-fixed": "#d7e2ff",
+              "tertiary": "#ffb873",
+              "surface-container-lowest": "#0a0e16",
+              "on-tertiary-container": "#412200",
+              "surface-container-high": "#262a33",
+              "secondary-container": "#344970",
+              "on-tertiary-fixed": "#2d1600",
+              "on-primary-fixed-variant": "#004492",
+              "on-primary": "#002f68",
+              "primary": "#acc7ff",
+              "primary-container": "#508ff8",
+              "surface-tint": "#acc7ff",
+              "on-primary-fixed": "#001a40",
+              "on-secondary": "#1a3055",
+              "outline": "#8c909e",
+              "surface-dim": "#0f131c",
+              "surface-bright": "#353942",
+              "on-secondary-fixed": "#011a3f",
+              "on-secondary-container": "#a4b8e6",
+              "surface": "#0f131c",
+              "inverse-on-surface": "#2c3039",
+              "on-error-container": "#ffdad6",
+              "secondary": "#b2c7f5"
+            },
+            fontFamily: {
+              "headline": ["Space Grotesk"],
+              "body": ["Manrope"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        body { font-family: 'Manrope', sans-serif; background-color: #0f131c; color: #dfe2ee; margin: 0; padding: 0; }
+        .font-headline { font-family: 'Space Grotesk', sans-serif; }
+        .font-label { font-family: 'Inter', sans-serif; text-transform: uppercase; letter-spacing: 0.1em; }
+        
+        .dot-matrix {
+            background-image: radial-gradient(rgba(172, 199, 255, 0.1) 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+        }
+
+        .glass-panel {
+            backdrop-filter: blur(12px);
+            background: rgba(28, 32, 40, 0.7);
+            border: 1px solid rgba(66, 71, 83, 0.15);
+        }
+
+        .primary-glow {
+            box-shadow: 0 0 20px rgba(80, 143, 248, 0.15);
+        }
+
+        .primary-glow-hover:hover {
+            box-shadow: 0 0 30px rgba(80, 143, 248, 0.3);
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            display: flex;
+            width: 200%;
+            animation: marquee 30s linear infinite;
+        }
+
+        .no-radius { border-radius: 0px !important; }
+        
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0a0e16; }
+        ::-webkit-scrollbar-thumb { background: #31353e; border-radius: 0px; }
+        ::-webkit-scrollbar-thumb:hover { background: #508ff8; }
+    </style>
+</head>
+<body class="bg-background selection:bg-primary/30 selection:text-primary-fixed">
+<!-- TopNavBar -->
+<nav class="fixed top-0 w-full z-50 border-b border-white/10 bg-surface/80 dark:bg-slate-950/80 backdrop-blur-xl">
+<div class="flex justify-between items-center w-full px-6 py-4 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-bold tracking-tighter text-slate-900 dark:text-white font-headline">INFYNIX</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-blue-600 dark:text-blue-400 font-bold border-b-2 border-blue-500 pb-1 font-body" href="#">Services</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-slate-900 dark:hover:text-white transition-colors font-body" href="#">How We Work</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-slate-900 dark:hover:text-white transition-colors font-body" href="#">Industries</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-slate-900 dark:hover:text-white transition-colors font-body" href="#">About</a>
+<a class="text-slate-600 dark:text-slate-400 font-medium hover:text-slate-900 dark:hover:text-white transition-colors font-body" href="#">Contact</a>
+</div>
+<button class="bg-primary-container text-on-primary-container px-6 py-2 font-headline font-bold hover:bg-primary transition-all duration-300 scale-95 active:scale-90 no-radius">
+                Start a Project
+            </button>
+</div>
+</nav>
+<main class="relative pt-20">
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden dot-matrix">
+<!-- Animated Background Glows -->
+<div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-secondary/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-7xl mx-auto px-6 relative z-10">
+<div class="flex flex-col space-y-8">
+<div class="inline-flex items-center space-x-3 bg-surface-container-highest/50 border border-outline-variant/20 px-4 py-1 self-start">
+<span class="w-2 h-2 bg-primary animate-pulse"></span>
+<span class="font-label text-[10px] tracking-widest text-primary">Engineering-first systems</span>
+</div>
+<h1 class="text-6xl md:text-8xl font-headline font-bold leading-[1.1] tracking-tighter">
+<span class="block">WE BUILD</span>
+<span class="block text-primary">THE SYSTEMS THAT</span>
+<span class="block">RUN YOUR BUSINESS.</span>
+</h1>
+<p class="max-w-xl text-lg text-outline font-body leading-relaxed">
+                        Architecting high-performance digital infrastructure for enterprises that demand precision, scalability, and absolute reliability.
+                    </p>
+<div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-6">
+<button class="bg-primary-container text-on-primary-container px-10 py-4 font-headline font-bold text-lg hover:bg-primary transition-all duration-300 no-radius primary-glow">
+                            Start a Project →
+                        </button>
+<button class="border border-outline-variant/30 text-on-surface px-10 py-4 font-headline font-bold text-lg hover:border-primary/50 transition-all duration-300 no-radius">
+                            See How We Work
+                        </button>
+</div>
+</div>
+</div>
+<!-- Absolute Technical Decor -->
+<div class="absolute bottom-20 right-10 text-right hidden lg:block">
+<div class="font-label text-[10px] text-outline-variant mb-2">SYSTEM_COORDINATES</div>
+<div class="font-headline text-xs text-outline">40.7128° N, 74.0060° W</div>
+</div>
+</section>
+<!-- Trust Bar (Marquee) -->
+<section class="bg-surface-container-lowest border-y border-white/5 py-12 overflow-hidden">
+<div class="animate-marquee whitespace-nowrap">
+<div class="flex space-x-24 items-center px-12">
+<span class="font-headline text-2xl font-bold text-outline-variant/40">FINTECH</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">LOGISTICS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">HEALTHCARE</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">SAAS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">OPERATIONS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">EDUCATION</span>
+<!-- Repeat for smooth loop -->
+<span class="font-headline text-2xl font-bold text-outline-variant/40">FINTECH</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">LOGISTICS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">HEALTHCARE</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">SAAS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">OPERATIONS</span>
+<span class="font-headline text-2xl font-bold text-outline-variant/40">EDUCATION</span>
+</div>
+</div>
+</section>
+<!-- Problem Statement -->
+<section class="py-32 px-6 max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+<div>
+<h2 class="font-headline text-4xl md:text-5xl font-bold leading-tight">
+                    "Most businesses are running on tools that were never designed for them."
+                </h2>
+<div class="w-24 h-1 bg-primary mt-8"></div>
+</div>
+<div class="space-y-12">
+<div class="border-l border-primary/30 pl-8">
+<h4 class="font-headline text-xl font-bold mb-2">Legacy Friction</h4>
+<p class="text-outline">Off-the-shelf software creates bottlenecks that slow down engineering velocity.</p>
+</div>
+<div class="border-l border-primary/30 pl-8">
+<h4 class="font-headline text-xl font-bold mb-2">Operational Decay</h4>
+<p class="text-outline">Unscalable processes eventually break under the weight of real-world data loads.</p>
+</div>
+<div class="border-l border-primary/30 pl-8">
+<h4 class="font-headline text-xl font-bold mb-2">Security Gaps</h4>
+<p class="text-outline">Generic solutions often fail to meet the rigorous security standards of modern enterprise.</p>
+</div>
+</div>
+</section>
+<!-- Services Grid (Bento Style) -->
+<section class="py-32 bg-surface-container-lowest dot-matrix">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex justify-between items-end mb-20">
+<div>
+<span class="font-label text-primary text-xs tracking-[0.3em]">Architectural Suite</span>
+<h3 class="font-headline text-4xl font-bold mt-4">CORE CAPABILITIES</h3>
+</div>
+<div class="hidden md:block text-right">
+<span class="font-label text-outline-variant text-[10px]">VER_0.4.2_ENGINEERING_DOCS</span>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-outline-variant/10 border border-outline-variant/10">
+<!-- Service Card 1 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="terminal">terminal</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Custom Backend Architecture</h4>
+<p class="text-sm text-outline leading-relaxed">High-concurrency systems built for massive throughput and zero downtime.</p>
+</div>
+<!-- Service Card 2 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="database">database</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Data Engineering</h4>
+<p class="text-sm text-outline leading-relaxed">Processing pipelines and real-time analytics for data-driven decision making.</p>
+</div>
+<!-- Service Card 3 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="cloud_sync">cloud_sync</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Cloud Infrastructure</h4>
+<p class="text-sm text-outline leading-relaxed">Autoscaling, multi-region cloud deployment using Terraform and Kubernetes.</p>
+</div>
+<!-- Service Card 4 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="security">security</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Security Audit</h4>
+<p class="text-sm text-outline leading-relaxed">Comprehensive penetration testing and infrastructure hardening for fintech.</p>
+</div>
+<!-- Service Card 5 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="api">api</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">API Ecosystems</h4>
+<p class="text-sm text-outline leading-relaxed">Standardizing internal and external communications via robust REST/GraphQL APIs.</p>
+</div>
+<!-- Service Card 6 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="monitoring">monitoring</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Observability</h4>
+<p class="text-sm text-outline leading-relaxed">Advanced telemetry and monitoring suites for enterprise visibility.</p>
+</div>
+<!-- Service Card 7 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="settings_input_component">settings_input_component</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Legacy Migration</h4>
+<p class="text-sm text-outline leading-relaxed">Systematic decoupling and modernization of monolithic legacy codebases.</p>
+</div>
+<!-- Service Card 8 -->
+<div class="bg-surface p-10 hover:bg-surface-container-high transition-all duration-300 group">
+<span class="material-symbols-outlined text-primary text-4xl mb-6" data-icon="precision_manufacturing">precision_manufacturing</span>
+<h4 class="font-headline text-xl font-bold mb-4 group-hover:text-primary transition-colors">Automation Engines</h4>
+<p class="text-sm text-outline leading-relaxed">Workflow automation and AI-integration to remove operational debt.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- How We Engage -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<h3 class="font-headline text-4xl font-bold mb-20 text-center">THE ENGAGEMENT BLUEPRINT</h3>
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 relative">
+<!-- Connectors for MD+ -->
+<div class="hidden md:block absolute top-12 left-0 w-full h-px bg-outline-variant/20 -z-10"></div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-24 h-24 bg-surface border border-outline-variant/30 flex items-center justify-center mb-8 relative group-hover:border-primary transition-colors">
+<span class="font-headline text-3xl font-bold text-primary">01</span>
+</div>
+<h5 class="font-headline font-bold mb-4">Discovery</h5>
+<p class="text-sm text-outline">Deep dive into existing bottlenecks and future scaling requirements.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-24 h-24 bg-surface border border-outline-variant/30 flex items-center justify-center mb-8 relative group-hover:border-primary transition-colors">
+<span class="font-headline text-3xl font-bold text-primary">02</span>
+</div>
+<h5 class="font-headline font-bold mb-4">Drafting</h5>
+<p class="text-sm text-outline">Technical specification and architectural blueprinting.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-24 h-24 bg-surface border border-outline-variant/30 flex items-center justify-center mb-8 relative group-hover:border-primary transition-colors">
+<span class="font-headline text-3xl font-bold text-primary">03</span>
+</div>
+<h5 class="font-headline font-bold mb-4">Execution</h5>
+<p class="text-sm text-outline">Sprint-based development with rigorous automated testing.</p>
+</div>
+<div class="flex flex-col items-center text-center group">
+<div class="w-24 h-24 bg-surface border border-outline-variant/30 flex items-center justify-center mb-8 relative group-hover:border-primary transition-colors">
+<span class="font-headline text-3xl font-bold text-primary">04</span>
+</div>
+<h5 class="font-headline font-bold mb-4">Scaling</h5>
+<p class="text-sm text-outline">Ongoing optimization and load-capacity expansion.</p>
+</div>
+</div>
+</section>
+<!-- Value Pillars / Stats -->
+<section class="py-32 bg-primary-container/5 relative overflow-hidden">
+<div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20">
+<div class="grid grid-cols-2 gap-px bg-outline-variant/10">
+<div class="bg-surface p-12 text-center">
+<div class="font-headline text-5xl font-bold text-primary mb-4">99.9%</div>
+<div class="font-label text-[10px] text-outline">System Uptime</div>
+</div>
+<div class="bg-surface p-12 text-center">
+<div class="font-headline text-5xl font-bold text-primary mb-4">40%</div>
+<div class="font-label text-[10px] text-outline">Efficiency Gain</div>
+</div>
+<div class="bg-surface p-12 text-center">
+<div class="font-headline text-5xl font-bold text-primary mb-4">150+</div>
+<div class="font-label text-[10px] text-outline">Deployments</div>
+</div>
+<div class="bg-surface p-12 text-center">
+<div class="font-headline text-5xl font-bold text-primary mb-4">24/7</div>
+<div class="font-label text-[10px] text-outline">Ops Support</div>
+</div>
+</div>
+<div class="flex flex-col justify-center">
+<span class="font-label text-primary text-xs tracking-widest mb-6">Value Pillars</span>
+<h3 class="font-headline text-5xl font-bold mb-8">PRECISION-DRIVEN ENGINEERING.</h3>
+<p class="text-lg text-outline mb-10 leading-relaxed">
+                        We don't just write code; we engineer value. Our systems are built to be self-healing, observable, and ready for the next decade of growth.
+                    </p>
+<div class="grid grid-cols-2 gap-6">
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+<span class="font-label text-[11px]">Clarity</span>
+</div>
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+<span class="font-label text-[11px]">Efficiency</span>
+</div>
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+<span class="font-label text-[11px]">Scalability</span>
+</div>
+<div class="flex items-center space-x-3">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="check_circle">check_circle</span>
+<span class="font-label text-[11px]">Reliability</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Use Cases -->
+<section class="py-32 px-6 max-w-7xl mx-auto">
+<h3 class="font-headline text-4xl font-bold mb-20 text-center">SCENARIOS</h3>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300">
+<span class="font-label text-outline-variant text-[10px] block mb-6">01 // STARTUP</span>
+<h4 class="font-headline text-2xl font-bold mb-6">Rapid Foundation</h4>
+<p class="text-outline text-sm mb-12">Building the MVP core with a architecture that won't require a total rewrite at 100k users.</p>
+<div class="aspect-video bg-surface-container-low border border-outline-variant/10 relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-50" data-alt="Dark aesthetic data dashboard with blue glowing charts and technical UI elements" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZTytgg_r5xAt7o3U2nmT_9-RJXdQi-1KZjbTux8TfdZPNuBTkZlmk5bC8HeSAxMI0r-LmJcrbLBqolrMltDOkpO21Ly-EGEZRnrf4k4lwjrMmmW7RI8U8eR_9DRivvMiuTXef3S5o-mRj1c0oNtVmbzxNiCNOZJCLr1Le2GU6eB6FjabhYRf20rLkFj_-ljw-mIOI2ziVyk6a2bsqpHGiCd31GBcfog7ZhTBJzgidy0o0_zZ-mxsb8q1qNVVTSHgIw2TzstlVzaGp"/>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300">
+<span class="font-label text-outline-variant text-[10px] block mb-6">02 // SCALING</span>
+<h4 class="font-headline text-2xl font-bold mb-6">System Hardening</h4>
+<p class="text-outline text-sm mb-12">Modernizing infrastructure for growing teams, ensuring zero-downtime deployments and better observability.</p>
+<div class="aspect-video bg-surface-container-low border border-outline-variant/10 relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-50" data-alt="Abstract digital globe and networking lines in deep blue and indigo tones with sharp technical detail" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwM_CC8EtTabMEphfAe_DVhErrxFn7M6spH87nHZnhmQw1hq9QOgihelnyMJFMXIYROPvvVeoRqTK7a0l-NVynVMuAH__9dpDeZYFpu-web9gTYkrkpxfdrf-YuFEcpW4cXWbzF0LRcJEIn20hHxhaQDiP81KkzQboTTYkNCQX8ISon5Tkue_s4RQhN4-TuXytyb7pPm-HUGbnirQfST55GqYoquOwb1uzk2AfTYRhKUWvkRCo0xhJ2K8aGTuQIeEObvzrrFEq4aqc"/>
+</div>
+</div>
+<div class="bg-surface-container border border-outline-variant/20 p-8 hover:border-primary transition-all duration-300">
+<span class="font-label text-outline-variant text-[10px] block mb-6">03 // OPERATOR</span>
+<h4 class="font-headline text-2xl font-bold mb-6">Legacy Decoupling</h4>
+<p class="text-outline text-sm mb-12">Extracting value from legacy systems through microservices and modern API layers.</p>
+<div class="aspect-video bg-surface-container-low border border-outline-variant/10 relative overflow-hidden">
+<img class="w-full h-full object-cover opacity-50" data-alt="Close-up of a high-end server rack with subtle blue indicator lights in a dark data center" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBUMKvMR3yFzI9jSaWX2LP29Ch3mZ1mO2dmlMktpRfrb50QEg6IAkmsuSw0gEOpNUEKNtzhpN42-u4692EHTZKFjZB0fIM0onhdO9b8eMKicHBVznlhc3IL6OEr60g4vf8aq1W9TmTn_TVgRmc08RLyUA0krX1C0AXCi9TqtqevS6j4den6VbEWVK6viaAtXYI_Yn1DXjMEGxvpy2D1bSgqq_6w3Iu2-qYJo0rzt_sELUvyPogWeFUR4K0WSACgo8azwOcQKoXcpkui"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Industries -->
+<section class="py-32 bg-surface-container-lowest">
+<div class="max-w-7xl mx-auto px-6 text-center">
+<h3 class="font-headline text-3xl font-bold mb-16">SECTORS WE TRANSFORM</h3>
+<div class="flex flex-wrap justify-center gap-4">
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="business_center">business_center</span>
+<span class="font-headline font-medium text-sm">Business Ops</span>
+</div>
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="account_balance">account_balance</span>
+<span class="font-headline font-medium text-sm">Finance</span>
+</div>
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="local_shipping">local_shipping</span>
+<span class="font-headline font-medium text-sm">Logistics</span>
+</div>
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="medical_services">medical_services</span>
+<span class="font-headline font-medium text-sm">Healthcare</span>
+</div>
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+<span class="font-headline font-medium text-sm">Education</span>
+</div>
+<div class="bg-surface border border-outline-variant/30 px-8 py-4 flex items-center space-x-4 hover:border-primary transition-colors cursor-default">
+<span class="material-symbols-outlined text-primary" data-icon="cloud">cloud</span>
+<span class="font-headline font-medium text-sm">Digital Services</span>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-40 relative overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/10 via-transparent to-secondary/5 -z-10"></div>
+<div class="max-w-4xl mx-auto px-6 text-center">
+<h2 class="font-headline text-5xl md:text-7xl font-bold mb-12">READY TO BUILD SOMETHING THAT LASTS?</h2>
+<div class="flex flex-col md:flex-row space-y-4 md:space-y-0 md:space-x-4">
+<input class="flex-1 bg-surface-container border-b-2 border-outline-variant focus:border-primary outline-none px-6 py-4 text-on-surface no-radius transition-all" placeholder="Enter your business email" type="email"/>
+<button class="bg-primary-container text-on-primary-container px-12 py-4 font-headline font-bold text-lg hover:bg-primary transition-all duration-300 no-radius primary-glow">
+                        Get in Touch
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-slate-950 dark:bg-black border-t border-white/5">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-8 py-16 max-w-7xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-black text-white font-headline">INFYNIX</div>
+<p class="text-slate-500 text-sm font-body">Engineering the next generation of architectural software systems. Precision built, enterprise scale.</p>
+<div class="flex space-x-4">
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined" data-icon="terminal">terminal</span></a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined" data-icon="hub">hub</span></a>
+<a class="text-slate-500 hover:text-white transition-colors" href="#"><span class="material-symbols-outlined" data-icon="lan">lan</span></a>
+</div>
+</div>
+<div>
+<h6 class="font-label text-slate-400 text-[11px] mb-8">Navigation</h6>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Services</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">How We Work</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Industries</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">About</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-label text-slate-400 text-[11px] mb-8">Resources</h6>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Tech Stack</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Case Studies</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Client Portal</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Open Source</a></li>
+</ul>
+</div>
+<div>
+<h6 class="font-label text-slate-400 text-[11px] mb-8">Legal</h6>
+<ul class="space-y-4">
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Privacy Policy</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Terms of Service</a></li>
+<li><a class="text-slate-500 hover:text-blue-400 transition-colors font-body text-sm hover:translate-x-1 inline-block" href="#">Security Compliance</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 py-8 px-8 max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center text-[10px] font-label text-slate-600">
+<div>© 2024 INFYNIX ARCHITECTURAL SYSTEMS. ALL RIGHTS RESERVED.</div>
+<div class="mt-4 md:mt-0 tracking-[0.2em]">DESIGNED FOR SCALE. ENGINEERED FOR SPEED.</div>
+</div>
+</footer>
+</body></html>
